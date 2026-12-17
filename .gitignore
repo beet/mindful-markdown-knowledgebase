@@ -46,3 +46,12 @@ Yearly reviews/*
 !Yearly reviews/README - Yearly reviews.md
 !Yearly reviews/Yearly review template.md
 
+
+# Obsidian session state and plugin binaries (install plugins from the README)
+.obsidian/workspace*.json
+.obsidian/core-plugins-migration.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/linear/data.json
+.obsidian/themes/
