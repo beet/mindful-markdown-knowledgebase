@@ -32,7 +32,7 @@ views:
     name: Active
     filters:
       and:
-        - note.status != "Done"
+        - '!status.containsAny("Done", "Backlogged", "Cancelled")'
     order:
       - file.name
       - status
@@ -50,3 +50,16 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: kanban
+    name: Kanban
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Backlogged
+      - WIP
+      - Done
+      - Cancelled
+      - Blocked
+    order:
+      - file.name

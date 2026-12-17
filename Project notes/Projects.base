@@ -46,3 +46,13 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: kanban
+    name: Kanban
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Backlogged
+      - WIP
+      - Done
+      - Cancelled
