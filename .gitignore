@@ -55,3 +55,9 @@ Yearly reviews/*
 .obsidian/plugins/*/styles.css
 .obsidian/plugins/linear/data.json
 .obsidian/themes/
+.obsidian/plugins/darlal-switcher-plus/data.json
+.obsidian/plugins/mermaid-tools/data.json
+.obsidian/plugins/obsidian-excalidraw-plugin/data.json
+.obsidian/plugins/obsidian-minimal-settings/data.json
+.obsidian/plugins/obsidian-style-settings/data.json
+.obsidian/plugins/table-editor-obsidian/data.json
