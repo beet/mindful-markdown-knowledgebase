@@ -19,12 +19,13 @@ for (const raw of selection.split('\n')) {
 const out = [];
 for (const [link, prefixes] of groups) {
   out.push(`- ${link}`);
-  const seen = new Set();
-  for (const p of prefixes) {
-    if (!p || seen.has(p)) continue;
-    seen.add(p);
-    out.push(`    - ${p}`);
-  }
+  // Summary of action prefixes:
+  // const seen = new Set();
+  // for (const p of prefixes) {
+  //   if (!p || seen.has(p)) continue;
+  //   seen.add(p);
+  //   out.push(`    - ${p}`);
+  // }
 }
 
 tR += out.join('\n');
