@@ -219,5 +219,14 @@
       ],
       "key": "D"
     }
+  ],
+  "obsidian-tasks-plugin:set-status-symbol-to-/": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "/"
+    }
   ]
 }
