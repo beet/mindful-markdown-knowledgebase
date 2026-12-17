@@ -61,4 +61,4 @@ Pressure: 🟢 / 🟡 / 🔴
 
 ## Goals
 
-- Set your high-level goals after completing last week's reflection in [[Weekly notes/<% nextWeek.format('YYYY-[W]WW') %>|Weekly notes - week <% nextWeek.format('WW') %>]]
+- Set your high-level goals after completing last week's reflection in [[wn <% nextWeek.format('YYYY-[W]WW') %>|Weekly notes - week <% nextWeek.format('WW') %>]]
